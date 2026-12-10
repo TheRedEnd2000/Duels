@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/plugin/duels.iml" filepath="$PROJECT_DIR$/plugin/duels.iml" />
+      <module fileurl="file://$PROJECT_DIR$/duels-parent.iml" filepath="$PROJECT_DIR$/duels-parent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/platform-api/duels-platform-api.iml" filepath="$PROJECT_DIR$/platform-api/duels-platform-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/modules/spigot-1_13plus/duels-spigot-1_13plus.iml" filepath="$PROJECT_DIR$/modules/spigot-1_13plus/duels-spigot-1_13plus.iml" />
+      <module fileurl="file://$PROJECT_DIR$/modules/spigot-1_20_5plus/duels-spigot-1_20_5plus.iml" filepath="$PROJECT_DIR$/modules/spigot-1_20_5plus/duels-spigot-1_20_5plus.iml" />
+      <module fileurl="file://$PROJECT_DIR$/modules/spigot-1_8/duels-spigot-1_8.iml" filepath="$PROJECT_DIR$/modules/spigot-1_8/duels-spigot-1_8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/modules/spigot-1_9plus/duels-spigot-1_9plus.iml" filepath="$PROJECT_DIR$/modules/spigot-1_9plus/duels-spigot-1_9plus.iml" />
+    </modules>
+  </component>
+</project>
