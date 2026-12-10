@@ -1,0 +1,267 @@
+# ==========================================================================
+#   Duels 2.0 - configuration
+#   Supports Minecraft 1.8 - latest (Spigot / Paper)
+# ==========================================================================
+
+# Shows the version of the config. DO NOT CHANGE THIS!
+config-version: 6
+
+# Language file in plugins/Duels/messages/ (en, de or your own messages_xx.yml)
+language: en
+
+storage:
+  # SQLITE, MYSQL, MARIADB or YAML
+  type: SQLITE
+  # Table prefix for SQLITE / MYSQL / MARIADB
+  table-prefix: "duels_"
+  # Auto save interval in minutes
+  autosave-minutes: 5
+  # Delete ELO and layouts of a kit when the kit is deleted
+  delete-kit-stats-with-kit: false
+  mysql:
+    host: localhost
+    port: 3306
+    database: duels
+    username: root
+    password: ""
+    use-ssl: false
+    pool:
+      maximum-pool-size: 8
+      minimum-idle: 2
+      connection-timeout: 10000
+      max-lifetime: 1800000
+
+lobby:
+  # Send players back to their old location instead of the lobby
+  return-to-previous-location: false
+  # Teleport players to the lobby when they join the server
+  teleport-on-join: false
+
+match:
+  countdown:
+    seconds: 5
+    title: true
+    chat: false
+    # Freeze players during the countdown
+    freeze: true
+    # Items that can be used during the countdown
+    allowed-items:
+      - "GOLDEN_APPLE"
+      - "ENCHANTED_GOLDEN_APPLE"
+      - "POTION"
+      - "SPLASH_POTION"
+      - "LINGERING_POTION"
+      - "COOKED_BEEF"
+  # Maximum match duration in seconds (-1 = no limit)
+  max-duration: 600
+  ending:
+    # Seconds between the result and sending everyone back
+    seconds: 15
+    fireworks:
+      enabled: true
+      # Fireworks per wave, interval in ticks (20 = 1 second)
+      amount: 4
+      interval: 15
+  rematch:
+    enabled: true
+    # Rematches after ranked matches are unranked
+    ranked-stays-ranked: false
+    # Use the same arena for the rematch
+    same-arena: false
+  # TELEPORT_BACK, ELIMINATE or NONE
+  leave-region: TELEPORT_BACK
+  # Allow PvP in arenas even if a protection plugin denies it
+  override-pvp-protection: true
+  # Minutes the post match inventories can be viewed
+  inventory-view-minutes: 5
+  chat:
+    # Separate chat for players in a match
+    isolate: false
+
+queue:
+  # Action bar while queued
+  action-bar: true
+  # Give a "leave queue" item while queued
+  give-leave-item: true
+
+ranked:
+  default-elo: 1000
+  k-factor: 32
+  min-change: 1
+  max-change: 50
+  # Unranked wins required before ranked queues can be joined (0 = disabled)
+  required-unranked-wins: 0
+  # ELO range for ranked matchmaking
+  elo-range:
+    start: 100
+    increase: 10
+    every-seconds: 5
+    max: 1000
+
+party:
+  # AUTO, DUELS or PARTIES
+  provider: AUTO
+  max-size: 8
+  invite-expiry-seconds: 60
+  # Team size of the party queue (2 = 2v2)
+  queue-team-size: 2
+  # Party members may still join solo queues
+  allow-solo-queue: false
+  disband-when-alone: false
+  # Messages starting with this go to the party chat
+  chat-prefix: "@"
+
+requests:
+  expiry-seconds: 60
+
+bets:
+  # Needs Vault + an economy plugin
+  enabled: false
+  step: 10
+  max: 10000
+  # Tax in percent
+  tax-percent: 0
+
+rewards:
+  # Placeholders: %player% %opponent% %kit% %arena% %elo_change% %type%
+  default:
+    win:
+      money: 0
+      commands: []
+    loss:
+      money: 0
+      commands: []
+  ranked:
+    win:
+      money: 0
+      commands: []
+    loss:
+      money: 0
+      commands: []
+
+rules:
+  # No damage ticks in combo mode (vanilla 20)
+  combo-no-damage-ticks: 3
+  # Sumo: blocks below spawn height that count as fallen off
+  sumo-fall-distance: 3
+
+regeneration:
+  # Milliseconds per tick for arena resets
+  max-ms-per-tick: 15
+
+replays:
+  # Needs the free plugin PacketEvents
+  enabled: true
+  # Replays are deleted when they are older than this many days (0 = never)
+  keep-days: 7
+  # Only the last X matches of every player are kept (0 = no limit)
+  keep-per-player: 20
+  # Recording stops after this many minutes
+  max-length-minutes: 30
+
+spectate:
+  announce: true
+  # Spectators go back to where they started spectating
+  return-to-previous-location: true
+
+scoreboard:
+  enabled: true
+  update-ticks: 20
+  # Show a scoreboard in the lobby too
+  lobby: false
+  # Coloured name tags: own team / enemies
+  team-colors: true
+  own-team-color: "&a"
+  enemy-team-color: "&c"
+  health-below-name: true
+
+leaderboards:
+  size: 10
+  refresh-seconds: 300
+
+stats:
+  match-history-size: 280
+  date-format: "dd.MM.yyyy HH:mm"
+
+restrictions:
+  # Worlds in which nobody can duel / queue
+  disabled-worlds:
+    - "banned_world_name_here"
+  commands:
+    # BLACKLIST or WHITELIST
+    mode: BLACKLIST
+    list:
+      - "spawn"
+      - "lobby"
+      - "hub"
+      - "home"
+      - "sethome"
+      - "back"
+      - "tpa"
+      - "tpaccept"
+      - "tpahere"
+      - "heal"
+      - "feed"
+      - "kit"
+      - "kits"
+      - "ec"
+      - "enderchest"
+      - "invsee"
+      - "fly"
+      - "gamemode"
+      - "gm"
+      - "vault"
+      - "pv"
+    # Always allowed (besides /duel and /duels)
+    always-allowed:
+      - "msg"
+      - "r"
+      - "tell"
+
+menus:
+  click-sound: true
+  default-kit-icon: IRON_SWORD
+  default-arena-icon: GRASS_BLOCK
+  # Colour of kit and arena names
+  kit-name-color: "&b"
+  arena-name-color: "&a"
+  # Word to cancel chat input (names, search, bets)
+  cancel-word: "cancel"
+  chat-input-timeout-seconds: 60
+
+items:
+  # Names and lore are in the language file
+  rematch:
+    enabled: true
+    material: PAPER
+    slot: 1
+  leave-match:
+    enabled: true
+    material: RED_BED
+    slot: 8
+  spectator-teleport:
+    enabled: true
+    material: COMPASS
+    slot: 0
+  spectator-leave:
+    enabled: true
+    material: RED_BED
+    slot: 8
+  queue-leave:
+    enabled: true
+    material: RED_DYE
+    slot: 8
+  wand:
+    enabled: true
+    material: BLAZE_ROD
+    slot: 0
+
+sounds:
+  menu-click: UI_BUTTON_CLICK
+  countdown: BLOCK_NOTE_BLOCK_HAT
+  match-start: ENTITY_ENDER_DRAGON_GROWL
+  victory: UI_TOAST_CHALLENGE_COMPLETE
+  defeat: ENTITY_VILLAGER_NO
+
+update-checker:
+  enabled: true

@@ -1,0 +1,60 @@
+name: Duels
+version: '${project.version}'
+main: de.theredend2000.duels.Main
+api-version: '1.13'
+authors: [ theredend2000 ]
+description: 1v1, ranked, party and team duels with kits, arenas and automatic arena regeneration.
+softdepend: [ PlaceholderAPI, Vault, Multiverse-Core, WorldGuard, packetevents, Parties ]
+
+commands:
+  duel:
+    description: Duel menu, requests, queues, spectating and stats
+    usage: /duel [player|accept|deny|leave|queue|party|spectate|replays|stats|top|editkit|settings]
+    aliases: [ 1v1 ]
+  duels:
+    description: Duels administration
+    usage: /duels [arena|kit|setlobby|wand|stats|match|reload|migrate]
+    aliases: [ dueladmin, da ]
+
+permissions:
+  duels.use:
+    description: Use /duel (menu, requests, queues)
+    default: true
+  duels.queue.ranked:
+    description: Join ranked queues
+    default: true
+  duels.party:
+    description: Use parties
+    default: true
+  duels.spectate:
+    description: Spectate matches
+    default: true
+  duels.spectate.bypass:
+    description: Spectate even if a player disabled spectators
+    default: op
+  duels.spectate.silent:
+    description: Spectate without being announced
+    default: op
+  duels.replay:
+    description: Watch replays of your own matches
+    default: true
+  duels.replay.others:
+    description: Watch replays of other players' matches
+    default: true
+  duels.replay.delete:
+    description: Delete replays in the replay menu
+    default: op
+  duels.bypass.commands:
+    description: Use every command during a duel
+    default: op
+  duels.admin.signs:
+    description: Create Duels signs
+    default: op
+  duels.admin:
+    description: All admin features (/duels)
+    default: op
+    children:
+      duels.admin.signs: true
+      duels.spectate.bypass: true
+      duels.bypass.commands: true
+      duels.replay.delete: true

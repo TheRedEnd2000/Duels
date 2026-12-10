@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b6d0deec-2c1c-4b7a-bcba-a1f9c72a0399" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Duels.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/arenas/Arena.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/arenas/ArenaManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/arenas/PlayAgain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/bstats/Metrics.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/commands/DuelCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/commands/DuelsCommand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/countdowns/ArenaDurationCountdown.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/countdowns/ArenaEndCountdown.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/countdowns/ArenaWaitingCountdown.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/extramanagers/ItemManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/extramanagers/ScoreboardManagers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/extramanagers/SpecialsManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/game/GameManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/game/GameState.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/InventoryManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/PlayerMenuUtility.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/arenaMenus/ArenaListMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/arenaMenus/ArenaMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/arenaMenus/ArenaPaginatedMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/kitMenus/KitListMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/kitMenus/KitMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/kitMenus/KitPaginatedMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/queueMenus/QueueListMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/queueMenus/QueueMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/inventorys/queueMenus/QueuePaginatedMenu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/kits/Kit.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/kits/KitManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/kits/Serialization.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/listeners/GameListeners.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/listeners/InventoryClickListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/listeners/OtherListeners.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/listeners/PlayerConnectionListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/listeners/PlayerInteractWithDuelItems.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/listeners/SignListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/placeholders/PlaceholderExtension.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/playerSaves/PlayerSaves.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/playerSaves/PlayerSavesManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/queue/Queue.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/queue/QueueManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/stats/StatsManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/util/BlockUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/util/HelpManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/util/ItemBuilder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/util/MessageKey.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/util/MessageManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/de/theredend2000/duels/util/Updater.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/config.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/messageFiles/messages-de.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/messageFiles/messages-en.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/plugin.yml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;TheRedEnd2000&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/TheRedEnd2000/Duels.git&quot;,
+    &quot;accountId&quot;: &quot;8d50f708-5a7f-417e-9d5a-9b92a26bf444&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4322686156539326" />
+      <entry key="MS500" value="1.8455722873775167" />
+      <entry key="S2" value="1.9589317213189155" />
+      <entry key="S5" value="1.9833657411384051" />
+      <entry key="S10" value="1.9916479925550221" />
+      <entry key="S30" value="1.9972082106839053" />
+      <entry key="S60" value="1.9986031297209554" />
+      <entry key="M2" value="1.999306918401927" />
+      <entry key="M5" value="2.0423041504488797" />
+      <entry key="M10" value="2.9612479531106795" />
+      <entry key="M15" value="4.892281851646157" />
+      <entry key="M30" value="11.23553934564991" />
+      <entry key="H1" value="18.994499951580558" />
+      <entry key="H2" value="25.249876992534947" />
+      <entry key="H4" value="29.255358700442603" />
+      <entry key="D1" value="33.15206574998594" />
+      <entry key="W1" value="33.8773833969556" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.5995242798733264E-154" />
+      <entry key="S10" value="1.7873449248049216E-77" />
+      <entry key="S30" value="4.1500772861020936E-26" />
+      <entry key="S60" value="2.917757201584595E-13" />
+      <entry key="M2" value="8.943520247515501E-7" />
+      <entry key="M5" value="0.010771413209820889" />
+      <entry key="M10" value="0.3077480189499253" />
+      <entry key="M15" value="0.9834088434618048" />
+      <entry key="M30" value="3.234382405219964" />
+      <entry key="H1" value="5.938088271623486" />
+      <entry key="H2" value="8.07268199076665" />
+      <entry key="H4" value="9.42058621142972" />
+      <entry key="D1" value="10.719035690214538" />
+      <entry key="W1" value="10.959404713132177" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.4648367740796057" />
+      <entry key="MS500" value="1.1991216066941064" />
+      <entry key="S2" value="1.7271758395761083" />
+      <entry key="S5" value="1.8830993911071643" />
+      <entry key="S10" value="1.9401623575568716" />
+      <entry key="S30" value="1.9797367458497859" />
+      <entry key="S60" value="1.9898281200368095" />
+      <entry key="M2" value="1.9949104100250767" />
+      <entry key="M5" value="2.0511840920752658" />
+      <entry key="M10" value="3.266432282805401" />
+      <entry key="M15" value="5.871626216008413" />
+      <entry key="M30" value="14.464069675579376" />
+      <entry key="H1" value="24.927406621331517" />
+      <entry key="H2" value="33.31908536261883" />
+      <entry key="H4" value="38.67393056662313" />
+      <entry key="D1" value="43.87072127574877" />
+      <entry key="W1" value="44.836732627259956" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3NF1QKrK4jMGxrDny4vxPNYDvK7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.duels [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.duels [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.duels-parent [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.duels-parent [package].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="duels-platform-api" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="duels-platform-api" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="duels-platform-api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="duels-platform-api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b6d0deec-2c1c-4b7a-bcba-a1f9c72a0399" name="Changes" comment="" />
+      <created>1796827983387</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796827983387</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

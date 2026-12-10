@@ -1,0 +1,43 @@
+# Lobby hotbar items
+# Actions:
+#   menu:<main|unranked|ranked|party-queue|duel|party|spectate|kit-editor|leaderboard|stats|settings>
+#   command:<command without />
+enabled: false
+# Clear the inventory before giving the items
+clear-inventory-on-join: false
+# Only give the items in these worlds (empty = all worlds)
+worlds: []
+
+items:
+  unranked:
+    material: IRON_SWORD
+    slot: 0
+    name: "&a&lUnranked &7(Right click)"
+    lore:
+      - "&7Play casual 1v1 duels."
+    action: "menu:unranked"
+  ranked:
+    material: DIAMOND_SWORD
+    slot: 1
+    name: "&b&lRanked &7(Right click)"
+    lore:
+      - "&7Fight for ELO."
+    action: "menu:ranked"
+    glow: true
+  kit-editor:
+    material: BOOK
+    slot: 4
+    name: "&e&lKit Editor &7(Right click)"
+    lore:
+      - "&7Arrange your kits."
+    action: "menu:kit-editor"
+  party:
+    material: CAKE
+    slot: 7
+    name: "&d&lParty &7(Right click)"
+    action: "menu:party"
+  menu:
+    material: NETHER_STAR
+    slot: 8
+    name: "&6&lDuels &7(Right click)"
+    action: "menu:main"

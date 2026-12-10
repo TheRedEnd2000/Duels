@@ -1,0 +1,1771 @@
+# Duels - English messages
+# Colours: &a, &l ... and hex &#RRGGBB (1.16+). %prefix% = prefix below.
+config-version: 6
+
+prefix: "&8[&9Duels&8] &7"
+
+types:
+  unranked: "Unranked"
+  ranked: "Ranked"
+  duel: "Duel"
+  party-queue: "2v2"
+  party-duel: "Party Duel"
+  party-split: "Party Split"
+
+stats:
+  elo: "ELO"
+  wins: "Wins"
+  losses: "Losses"
+  draws: "Draws"
+  kills: "Kills"
+  deaths: "Deaths"
+  winstreak: "Win streak"
+  best_winstreak: "Best win streak"
+  matches: "Matches"
+
+placeholders:
+  none: "-"
+  not-in-match: "-"
+
+general:
+  only-players: "%prefix%&cOnly players can use this command."
+  no-permission: "%prefix%&cYou don't have permission to do that."
+  player-not-found: "%prefix%&cThis player is not online or does not exist."
+  busy: "%prefix%&cYou can't do that right now (duel, spectating or kit editor)."
+  disabled-world: "%prefix%&cDuels are disabled in this world."
+  usage: "%prefix%&cUsage: &e%usage%"
+  invalid-name: "%prefix%&cNames may only contain &eletters, numbers, _ and - &c(max. 32)."
+  invalid-number: "%prefix%&cPlease enter a valid number."
+  hold-item: "%prefix%&cHold the item you want to use in your main hand."
+  command-blocked: "%prefix%&cYou can't use this command during a duel."
+  nothing-to-leave: "%prefix%&cYou are not in a duel, queue or spectating."
+  state-restored: "%prefix%&aYour inventory from an interrupted duel was given back."
+  chat-input-cancel-hint: "&8(Type &7%word% &8to cancel)"
+  chat-input-cancelled: "%prefix%&7Input cancelled."
+  update-available: "%prefix%&eA new version is available: &7%current% &8→ &a%latest%"
+  search-prompt: "%prefix%&7Type a search term in the chat:"
+
+help:
+  duel:
+    - "&8&m-----------&r &9&lDuels &8&m-----------"
+    - "&e/duel &8- &7Open the duel menu"
+    - "&e/duel <player> [kit] &8- &7Challenge a player"
+    - "&e/duel accept|deny <player> &8- &7Answer a request"
+    - "&e/duel queue <kit> [ranked|party] &8- &7Join a queue"
+    - "&e/duel leave &8- &7Leave queue / duel / spectating"
+    - "&e/duel spectate [player] &8- &7Watch a duel"
+    - "&e/duel stats [player] &8- &7Statistics"
+    - "&e/duel top &8- &7Leaderboards"
+    - "&e/duel editkit [kit] &8- &7Arrange your kits"
+    - "&e/duel settings &8- &7Personal settings"
+    - "&e/duel party &8- &7Party menu"
+    - "&e/duel replays [player|all] &8- &7Watch replays"
+  party:
+    - "&8&m-----------&r &d&lParty &8&m-----------"
+    - "&e/duel party &8- &7Party menu"
+    - "&e/duel party create|leave|disband"
+    - "&e/duel party invite|accept|deny|kick|promote <player>"
+    - "&e/duel party join <leader> &8- &7Join an open party"
+    - "&e/duel party open &8- &7Open / close your party"
+    - "&e/duel party duel <leader> &8- &7Challenge another party"
+    - "&e/duel party split [kit] &8- &7Fight inside your party"
+    - "&e/duel party chat <message> &8- &7or start with &e@"
+  admin:
+    - "&8&m-----------&r &c&lDuels Admin &8&m-----------"
+    - "&e/duels &8- &7Admin menu"
+    - "&e/duels arena create|delete|edit|list <arena>"
+    - "&e/duels arena setspawn <arena> <a|b|spectator|lobby>"
+    - "&e/duels arena setregion <arena> &8- &7from wand selection"
+    - "&e/duels arena rename <arena> <new name>"
+    - "&e/duels arena tp|enable|disable <arena>"
+    - "&e/duels kit create|save|delete|edit|load|seticon <kit>"
+    - "&e/duels kit rename <kit> <new name>"
+    - "&e/duels lobby <set|reset|tp> &8| &e/duels wand"
+    - "&e/duels stats <get|set|add|remove|reset|setkitelo> <player> ..."
+    - "&e/duels match list | end <id>"
+    - "&e/duels migrate <yaml|sqlite|mysql|mariadb>"
+    - "&e/duels reload"
+
+items:
+  rematch:
+    name: "&a&lRematch &7(Right click)"
+    lore:
+      - "&7Ask your opponent for a rematch."
+  leave-match:
+    name: "&c&lLeave &7(Right click)"
+    lore:
+      - "&7Back to the lobby."
+  spectator-teleport:
+    name: "&b&lTeleport &7(Right click)"
+    lore:
+      - "&7Teleport to a fighter."
+  spectator-leave:
+    name: "&c&lStop spectating &7(Right click)"
+    lore:
+      - "&7Back to where you were."
+  queue-leave:
+    name: "&c&lLeave queue &7(Right click)"
+    lore:
+      - "&7Stop searching for an opponent."
+  wand:
+    name: "&6&lArena wand"
+    lore:
+      - "&7Left click: &ePosition 1"
+      - "&7Right click: &ePosition 2"
+      - "&7Then: &e/duels arena setregion <arena>"
+
+queue:
+  joined: "%prefix%&7You joined the &e%type% &7queue for %kit%&7."
+  left: "%prefix%&7You left the queue for %kit%&7."
+  found: "%prefix%&aOpponent found! &7You fight against &e%opponent%&7."
+  waiting-for-arena: "%prefix%&eOpponent found, waiting for a free arena..."
+  member-left: "%prefix%&cA party member went offline, you were removed from the queue."
+  kit-unavailable: "%prefix%&cThis kit is not available."
+  no-arena: "%prefix%&cThere is no matching arena set up for %kit%&c."
+  not-ranked: "%prefix%&cThis kit has no ranked queue."
+  not-unranked: "%prefix%&cThis kit has no unranked queue."
+  ranked-locked: "%prefix%&cYou need &e%wins% &cwins before you can play ranked."
+  party-size: "%prefix%&cYour party needs exactly &e%size% &cmembers for this queue."
+  leave-party-first: "%prefix%&cLeave your party first or use the party queue."
+  action-bar: "&7Searching &8» %kit% &8| &e%time% &8| &7%players% in queue"
+  action-bar-ranked: "&bRanked &8» %kit% &8| &e%time% &8| &7ELO %elo% &8± &7%range%"
+
+requests:
+  self: "%prefix%&cYou can't duel yourself."
+  target-busy: "%prefix%&e%player% &cis busy right now."
+  target-disabled: "%prefix%&e%player% &cdoes not accept duel requests."
+  already-sent: "%prefix%&cYou already sent &e%player% &ca request."
+  target-not-party-leader: "%prefix%&e%player% &cis not the leader of a party."
+  same-party: "%prefix%&cYou are in the same party - use &e/duel party split&c."
+  choose-kit: "%prefix%&cChoose a kit first."
+  random-arena: "&7Random"
+  random-kit: "&7Random"
+  no-kit-available: "%prefix%&cThere is no kit you can both play."
+  no-bet: "&7No bet"
+  sent: "%prefix%&7Duel request sent to &e%player% &8(%kit%&8, %arena%&8, %bet%&8)&7. Expires in %seconds%s."
+  party-sent: "%prefix%&7Party duel request sent to &e%player%&7's party &8(%kit%&8)&7."
+  received:
+    - ""
+    - "&8&m------------&r &9&lDuel Request &8&m------------"
+    - "&e%player% &7wants to duel you!"
+    - "&7Kit: %kit%   &7Arena: %arena%   &7Bet: &6%bet%"
+  party-received:
+    - ""
+    - "&8&m------------&r &d&lParty Duel &8&m------------"
+    - "&e%player%&7's party challenges your party! &8(%size%)"
+    - "&7Kit: %kit%   &7Arena: %arena%"
+  accept-button: "&a&l[ACCEPT]"
+  deny-button: "&c&l[DENY]"
+  accept-hover: "&aAccept the duel of %player%"
+  deny-hover: "&cDeny the duel of %player%"
+  none: "%prefix%&cYou have no request from &e%player%&c."
+  accepted: "%prefix%&a%player% accepted your duel!"
+  accepted-self: "%prefix%&aYou accepted the duel of %player%."
+  denied: "%prefix%&c%player% denied your duel."
+  denied-self: "%prefix%&7You denied the duel of &e%player%&7."
+  expired: "%prefix%&7Your duel request to &e%player% &7expired."
+  expired-target: "%prefix%&7The duel request of &e%player% &7expired."
+
+bets:
+  not-enough-money: "%prefix%&e%player% &cdoes not have &6%amount%&c."
+  not-enough-money-self: "%prefix%&cYou don't have &6%amount%&c."
+  won: "%prefix%&6%winner% &7won the bet and receives &6%amount%&7!"
+  refunded: "%prefix%&7Draw - the bets of &6%amount% &7were refunded."
+
+match:
+  start-failed:
+    player-busy: "%prefix%&cThe duel could not start: &e%player% &cis busy."
+    disabled-world: "%prefix%&cThe duel could not start: &e%player% &cis in a disabled world."
+    kit-unavailable: "%prefix%&cThe duel could not start: the kit is not available."
+    no-arena: "%prefix%&cThere is no free arena right now. Please try again in a moment."
+  start-message:
+    - "&8&m-------------------------------------"
+    - "  &9&lDuel &8» &f%type%"
+    - "  &7Opponent: &c%opponents%"
+    - "  &7Kit: %kit%  &7Arena: %arena%"
+    - "  &7Bet: &6%bet%"
+    - "&8&m-------------------------------------"
+  start-message-ranked:
+    - "&8&m-------------------------------------"
+    - "  &b&lRanked &8» %kit%"
+    - "  &7You &8(&b%elo%&8) &7vs &c%opponents% &8(&b%opponent_elo%&8)"
+    - "  &7Arena: %arena%"
+    - "&8&m-------------------------------------"
+  countdown:
+    title: "&e&l%seconds%"
+    subtitle: "&7Get ready..."
+    chat: "%prefix%&7The duel starts in &e%seconds%&7..."
+  started:
+    title: "&a&lFIGHT!"
+    subtitle: "&7Good luck"
+    chat: "%prefix%&aThe duel started!"
+  death:
+    killed-by: "%prefix%%player% &7was killed by %killer% &8(&c%health%❤&8)"
+    void: "%prefix%%player% &7fell into the void."
+    fall: "%prefix%%player% &7hit the ground too hard."
+    fire: "%prefix%%player% &7burned to death."
+    lava: "%prefix%%player% &7tried to swim in lava."
+    projectile: "%prefix%%player% &7was shot."
+    explosion: "%prefix%%player% &7blew up."
+    magic: "%prefix%%player% &7was killed by magic."
+    drowning: "%prefix%%player% &7drowned."
+    water: "%prefix%%player% &7fell into the water."
+    sumo: "%prefix%%player% &7was pushed off the platform."
+    boxing: "%prefix%%player% &7was boxed out."
+    left-arena: "%prefix%%player% &7left the arena."
+    quit: "%prefix%%player% &7left the server."
+    forfeit: "%prefix%%player% &7gave up."
+    generic: "%prefix%%player% &7died."
+  end:
+    header:
+      - "&8&m-------------------------------------"
+      - "  &9&lDuel over &8» &f%type% &8| %kit% &8| &7%arena% &8| &7%duration%"
+    winner-line: "  &a&lWinner: "
+    loser-line: "  &c&lLoser: "
+    draw-line: "  &e&lDraw &8(&7%reason%&8)"
+    elo-line: "  &7ELO: &a%winner% %winner_elo% (+%change%) &8| &c%loser% %loser_elo% (-%change%)"
+    footer:
+      - "&8&m-------------------------------------"
+    victory-title: "&6&lVICTORY"
+    victory-subtitle: "&7Well played!"
+    defeat-title: "&c&lDEFEAT"
+    defeat-subtitle: "&e%winner% &7won the duel"
+    draw-title: "&e&lDRAW"
+    draw-subtitle: "&7Nobody won"
+    money-reward: "%prefix%&7You received &6%amount%&7."
+    reasons:
+      timeout: "time is up"
+      forced: "ended by an admin"
+      eliminated: "-"
+  rematch:
+    sent: "%prefix%&7You asked &e%player% &7for a rematch."
+    received: "%prefix%&e%player% &7wants a rematch! Right click the &aRematch &7item."
+    already-voted: "%prefix%&7You already asked for a rematch."
+    opponent-left: "%prefix%&cYour opponent already left."
+  inventory-expired: "%prefix%&cThis inventory is no longer available."
+  pearl-cooldown: "%prefix%&cEnder pearl cooldown: &e%seconds%s"
+  build-outside: "%prefix%&cYou can't build outside the arena."
+  break-only-placed: "%prefix%&cYou can only break blocks placed during the duel."
+  leave-region: "%prefix%&cYou can't leave the arena."
+
+spectate:
+  not-in-match: "%prefix%&cThis player is not in a duel."
+  disabled-by-player: "%prefix%&e%player% &cdoes not allow spectators."
+  started: "%prefix%&7You are now spectating &e%players%&7."
+  announce: "%prefix%&e%player% &7is now spectating."
+  stopped: "%prefix%&7You stopped spectating."
+  match-over: "%prefix%&7The duel you watched is over."
+
+party:
+  created: "%prefix%&aYou created a party. Invite players with &e/duel party invite <player>&a."
+  already-in-party: "%prefix%&cYou are already in a party."
+  not-in-party: "%prefix%&cYou are not in a party."
+  only-leader: "%prefix%&cOnly the party leader can do that."
+  invite-self: "%prefix%&cYou can't invite yourself."
+  target-in-party: "%prefix%&e%player% &cis already in a party."
+  invites-disabled: "%prefix%&e%player% &cdoes not accept party invites."
+  full: "%prefix%&cThe party is full (max. %max%)."
+  invite-sent: "%prefix%&7You invited &e%player% &7to your party."
+  invite-received:
+    - ""
+    - "&8&m-----------&r &d&lParty Invite &8&m-----------"
+    - "&e%player% &7invited you to their party!"
+  invite-accept-button: "&a&l[JOIN]"
+  invite-deny-button: "&c&l[DENY]"
+  invite-accept-hover: "&aJoin the party"
+  invite-deny-hover: "&cDeny the invite"
+  no-invite: "%prefix%&cYou have no valid invite from this player."
+  not-open: "%prefix%&cThis party is not open."
+  joined: "%prefix%&e%player% &ajoined the party."
+  invite-denied: "%prefix%&e%player% &cdenied your party invite."
+  invite-denied-self: "%prefix%&7You denied the invite of &e%player%&7."
+  left: "%prefix%&e%player% &7left the party."
+  left-self: "%prefix%&7You left the party."
+  not-member: "%prefix%&cThis player is not in your party."
+  kicked: "%prefix%&e%player% &7was kicked from the party."
+  kicked-self: "%prefix%&cYou were kicked from the party."
+  new-leader: "%prefix%&e%player% &7is the new party leader."
+  disbanded: "%prefix%&cThe party was disbanded."
+  opened: "%prefix%&7The party is now &aopen &8(/duel party join %player%)&7."
+  closed: "%prefix%&7The party is now &cclosed&7."
+  member-busy: "%prefix%&e%player% &cis busy right now."
+  split-too-small: "%prefix%&cYou need at least 2 online members for a split fight."
+  chat-format: "&d&lParty &8» &e%player%&8: &f%message%"
+  info:
+    - "&8&m-----------&r &d&lParty &8&m-----------"
+    - "&7Leader: &e%leader%"
+    - "&7Members: &f%members%"
+  external: "%prefix%&7Parties are handled by &e%plugin%&7. Use its commands."
+
+kit-editor:
+  not-editable: "%prefix%&cThis kit can't be edited."
+  started: "%prefix%&7Arrange the items of %kit% &7in your inventory and click &aSave&7."
+  invalid: "%prefix%&cThe layout is invalid (items missing or added). Click &eReset &cif needed."
+  saved: "%prefix%&aYour layout for %kit% &awas saved."
+  reset: "%prefix%&7The default layout of %kit% &7was restored."
+  cancelled: "%prefix%&7Kit editor closed without saving."
+
+arena:
+  name-prompt: "%prefix%&7Enter a name for the arena in chat:"
+  exists: "%prefix%&cThe arena &e%arena% &calready exists."
+  not-found: "%prefix%&cThere is no arena called &e%arena%&c."
+  created: "%prefix%&aArena &e%arena% &acreated. Set it up in the editor."
+  deleted: "%prefix%&7Arena &e%arena% &7deleted."
+  in-use: "%prefix%&cThis arena is in use or regenerating right now."
+  location-set: "%prefix%&a%location% &7of &e%arena% &7set to your position."
+  no-location: "%prefix%&cThis location is not set (or its world is not loaded)."
+  region-set: "%prefix%&aRegion of &e%arena% &aset &8(%size%)&a."
+  no-selection: "%prefix%&cSelect both positions with the arena wand first."
+  no-region: "%prefix%&cSet the arena area (corner 1 and 2) first."
+  wand-received: "%prefix%&7Left click = pos1, right click = pos2."
+  wand-pos: "%prefix%&7Position &e%pos% &7set &8(%location%)"
+  enabled: "%prefix%&aArena &e%arena% &aenabled."
+  disabled: "%prefix%&cArena &e%arena% &cdisabled."
+  list-header: "%prefix%&7Arenas:"
+  list-entry: "&8- &e%arena% &8(%status%&8)"
+  renamed: "%prefix%&7Arena &e%old% &7renamed to &e%new%&7."
+  location-removed: "%prefix%&7%location% &7of &e%arena% &7removed."
+  setup:
+    spawn-a: "Spawn 1"
+    spawn-b: "Spawn 2"
+    region: "Arena area"
+    world-not-loaded: "World not loaded"
+  region-shown: "%prefix%&7The arena area is shown for a few seconds."
+
+kit:
+  name-prompt: "%prefix%&7Enter a name for the kit in chat (your inventory becomes the kit):"
+  permission-prompt: "%prefix%&7Enter the permission needed for this kit &8(e.g. &f%suggested%&8)&7:"
+  permission-set: "%prefix%&7Players now need &e%permission% &7for &e%kit%&7."
+  exists: "%prefix%&cThe kit &e%kit% &calready exists."
+  not-found: "%prefix%&cThere is no kit called &e%kit%&c."
+  created: "%prefix%&aKit &e%kit% &acreated from your inventory."
+  deleted: "%prefix%&7Kit &e%kit% &7deleted."
+  contents-set: "%prefix%&aThe contents of &e%kit% &awere replaced by your inventory."
+  loaded: "%prefix%&7Kit &e%kit% &7loaded into your inventory."
+  icon-set: "%prefix%&7Icon of &e%kit% &7set to &e%icon%&7."
+  renamed: "%prefix%&7Kit &e%old% &7renamed to &e%new%&7."
+  list-header: "%prefix%&7Kits:"
+  list-entry: "&8- %display%"
+  description-line-prompt: "%prefix%&7Type the text for line &e%number% &7(colour codes allowed):"
+  mode-set: "%prefix%&7Mode of &e%kit% &7is now &e%mode%&7. The rules were set accordingly."
+
+admin:
+  reloaded: "%prefix%&aDuels reloaded."
+  lobby-set: "%prefix%&aThe lobby was set to your position."
+  lobby-reset: "%prefix%&7The lobby was removed. Players now return to their previous location."
+  no-lobby: "%prefix%&cNo lobby is set."
+  match-not-found: "%prefix%&cThere is no running match with this id."
+  match-ended: "%prefix%&7The match &e%team_a% &7vs &e%team_b% &8(%kit%) &7was ended."
+  match-list-header: "%prefix%&7Running matches: &e%count%"
+  match-list-entry: "&8- &e%id% &8» &f%team_a% &7vs &f%team_b% &8(%kit%, %arena%, %state%)"
+  stats-get:
+    - "&8&m-----------&r &9&l%player% &8&m-----------"
+    - "&7ELO: &b%elo%"
+    - "&7Wins: &a%wins% &8| &7Losses: &c%losses% &8| &7Draws: &e%draws%"
+    - "&7Kills: &a%kills% &8| &7Deaths: &c%deaths% &8| &7K/D: &e%kd%"
+    - "&7Win streak: &6%winstreak% &8(best %best%)"
+    - "&7Matches: &f%matches%"
+  stats-invalid: "%prefix%&cUnknown statistic. Use: elo, wins, losses, draws, kills, deaths, winstreak, best_winstreak, matches"
+  stats-changed: "%prefix%&7%stat% of &e%player% &7is now &e%value%&7."
+  stats-reset: "%prefix%&7Stats of &e%player% &7were reset."
+  migrate-running: "%prefix%&cA migration is already running."
+  migrate-same: "%prefix%&cThis storage is already in use."
+  migrate-unknown: "%prefix%&cUnknown storage type &e%type%&c."
+  migrate-started: "%prefix%&7Copying player data from &e%from% &7to &e%to%&7..."
+  migrate-done: "%prefix%&a%count% players copied. storage.type is now &e%to% &a- restart the server to switch."
+  migrate-failed: "%prefix%&cMigration failed: %error%"
+
+signs:
+  header: "&8[&9Duels&8]"
+  invalid: "%prefix%&cInvalid sign. Line 2: unranked|ranked|party|menu|leave, line 3: kit name."
+  created: "%prefix%&aDuels sign created."
+  action:
+    unranked: "&aUnranked"
+    ranked: "&bRanked"
+    party: "&d2v2"
+    menu: "&6Menu"
+    leave: "&cLeave queue"
+
+interact:
+  doors:
+    name: "Doors"
+    blocks: "wooden and iron doors"
+  trapdoors:
+    name: "Trapdoors"
+    blocks: "all trapdoors"
+  fence-gates:
+    name: "Fence gates"
+    blocks: "all fence gates"
+  buttons:
+    name: "Buttons"
+    blocks: "wooden and stone buttons"
+  levers:
+    name: "Levers"
+    blocks: "levers"
+  pressure-plates:
+    name: "Pressure plates"
+    blocks: "pressure plates, tripwire"
+  containers:
+    name: "Containers"
+    blocks: "chests, barrels, furnaces, hoppers, shulkers ..."
+  workstations:
+    name: "Workstations"
+    blocks: "crafting table, anvil, enchanting table ..."
+  beds:
+    name: "Beds"
+    blocks: "all beds"
+  redstone:
+    name: "Redstone"
+    blocks: "repeater, comparator, note block ..."
+  other:
+    name: "Other"
+    blocks: "cake, signs, flower pots, cauldrons ..."
+
+modes:
+  classic:
+    name: "Classic"
+    description: "Normal fight to the death."
+  sumo:
+    name: "Sumo"
+    description: "No damage - whoever falls off or into water loses."
+  boxing:
+    name: "Boxing"
+    description: "No damage - first to land the set number of hits wins."
+  combo:
+    name: "Combo"
+    description: "Almost no hit delay, fast combos."
+  build-uhc:
+    name: "Build UHC"
+    description: "Fight with building, lava and water, no natural regeneration."
+
+rules:
+  build:
+    name: "&eBuilding"
+    description: "&7Players can place blocks."
+  break-all-blocks:
+    name: "&eBreak map"
+    description: "&7Break the arena itself too."
+  hunger:
+    name: "&eHunger"
+    description: "&7The hunger bar goes down."
+  natural-regeneration:
+    name: "&eNatural regeneration"
+    description: "&7Health regenerates by itself."
+  fall-damage:
+    name: "&eFall damage"
+    description: "&7Players take fall damage."
+  drop-items:
+    name: "&eDrop items"
+    description: "&7Items can be dropped."
+  pickup-items:
+    name: "&ePick up items"
+    description: "&7Items can be picked up."
+  friendly-fire:
+    name: "&eFriendly fire"
+    description: "&7Team members can hit each other."
+  death-in-water:
+    name: "&eDeath in water"
+    description: "&7Falling into water loses."
+  legacy-combat:
+    name: "&e1.8 combat"
+    description: "&71.8 style combat, no cooldown."
+  boxing-hits:
+    name: "Hits to win"
+    description: "&7Hits to win, added up in teams."
+  enderpearl-cooldown:
+    name: "&eEnder pearl cooldown"
+    description: "&7Seconds between two pearls."
+  max-health:
+    name: "&eMax health"
+    description: "&7Maximum health in half hearts."
+  countdown:
+    name: "&eCountdown"
+    description: "&7Seconds until the fight starts."
+
+replay:
+  disabled: "%prefix%&cReplays are not enabled on this server &8(PacketEvents is missing)&c."
+  not-found: "%prefix%&cThis replay doesn't exist anymore."
+  not-ready: "%prefix%&eThe replay is ready as soon as the match is over."
+  loading: "%prefix%&7Loading replay..."
+  broken: "%prefix%&cThe replay could not be read."
+  world-missing: "%prefix%&cThe world &e%world% &cof the replay is not loaded."
+  started: "%prefix%&7Replay: %players% &8(%length%)&7. Use the items in your hotbar."
+  stopped: "%prefix%&7You left the replay."
+  finished: "%prefix%&7The replay is over. &8(play item = restart, bed = leave)"
+  eliminated: "&8[&d%time%&8] %player% &7was eliminated."
+  deleted: "%prefix%&7Replay deleted."
+  state-playing: "&a▶"
+  state-paused: "&e❚❚"
+  action-bar: "%state% &f%time% &7/ &f%length% &8| &e%speed% &8| %players%"
+  items:
+    players:
+      name: "&ePlayers"
+      lore:
+        - "&7Teleport to a player."
+    back:
+      name: "&c« 10 seconds"
+      lore:
+        - "&7Rewinds 10 seconds."
+    pause:
+      name: "&ePause"
+      lore:
+        - "&7Pauses the replay."
+    play:
+      name: "&aPlay"
+      lore:
+        - "&7Continues the replay."
+        - "&7At the end: starts over."
+    forward:
+      name: "&a10 seconds »"
+      lore:
+        - "&7Skips 10 seconds."
+    speed:
+      name: "&bSpeed: &f%speed%"
+      lore:
+        - "&7Switches between 0.25x, 0.5x,"
+        - "&71x, 2x and 4x."
+    leave:
+      name: "&cLeave replay"
+      lore:
+        - "&7Takes you back."
+
+scoreboard:
+  match-starting:
+    title: "&9&lDUELS"
+    lines:
+      - "&8&m-----------------"
+      - "&7Opponent: &c%opponent%"
+      - "&7Kit: %kit%"
+      - "&7Arena: &f%arena%"
+      - ""
+      - "&eStarting in &f%countdown%s"
+      - "&8&m-----------------"
+  match:
+    title: "&9&lDUELS"
+    lines:
+      - "&8&m-----------------"
+      - "&7Opponent: &c%opponent%"
+      - "&7Their health: &c%opponent_health%❤"
+      - ""
+      - "&7Your ping: &a%ping%ms"
+      - "&7Their ping: &c%opponent_ping%ms"
+      - "&7Hits: &a%hits% &8| &c%opponent_hits%"
+      - ""
+      - "&7Kit: %kit% &8| &f%duration%"
+      - "&8&m-----------------"
+  match-team:
+    title: "&9&lDUELS"
+    lines:
+      - "&8&m-----------------"
+      - "&7Your team: &a%team_alive%"
+      - "&7Enemies: &c%enemy_alive%"
+      - ""
+      - "&7Hits: &a%hits%"
+      - "&7Kit: %kit%"
+      - "&7Time: &f%duration%"
+      - "&8&m-----------------"
+  match-ending:
+    title: "&9&lDUELS"
+    lines:
+      - "&8&m-----------------"
+      - "&7Duel over!"
+      - "&7Back in &f%countdown%s"
+      - "&8&m-----------------"
+  spectating:
+    title: "&9&lDUELS &7(Spectator)"
+    lines:
+      - "&8&m-----------------"
+      - "&9%players_a% &8(%alive_a%)"
+      - "&7vs"
+      - "&c%players_b% &8(%alive_b%)"
+      - ""
+      - "&7Kit: %kit%"
+      - "&7Time: &f%duration%"
+      - "&8&m-----------------"
+  queue:
+    title: "&9&lDUELS"
+    lines:
+      - "&8&m-----------------"
+      - "&7Queue: &f%queue_type%"
+      - "&7Kit: %queue_kit%"
+      - "&7Waiting: &e%queue_time%"
+      - "&7Players: &f%queue_players%"
+      - ""
+      - "&7Playing: &f%in_match%"
+      - "&8&m-----------------"
+  lobby:
+    title: "&9&lDUELS"
+    lines:
+      - "&8&m-----------------"
+      - "&7ELO: &b%elo%"
+      - "&7Wins: &a%wins%"
+      - "&7Losses: &c%losses%"
+      - "&7Win streak: &6%winstreak%"
+      - ""
+      - "&7Online: &f%online%"
+      - "&7Playing: &f%in_match%"
+      - "&7Queued: &f%in_queue%"
+      - "&8&m-----------------"
+
+gui:
+  common:
+    close: "&cClose"
+    back: "&7« Back to %menu%"
+    previous-page: "&aPrevious page &7"
+    next-page: "&aNext page &7"
+    page-lore:
+      - "&8▸ &7Page &f%page% &7of &f%pages%"
+      - ""
+      - "&e&lClick &7one page"
+      - "&e&lShift-click &710 pages"
+    enabled: "&aEnabled"
+    disabled: "&cDisabled"
+    text-yes: "&aYes"
+    text-no: "&cNo"
+    all: "all"
+    empty:
+      name: "&cNothing here"
+      lore: []
+  arena-status:
+    free: "&aready"
+    in_use: "&cin use"
+    resetting: "&eregenerating"
+    disabled: "&8disabled / incomplete"
+  match-state:
+    starting: "&estarting"
+    running: "&afighting"
+    ending: "&6ending"
+    finished: "&8finished"
+
+  main:
+    title: "&9&lDuels"
+    profile:
+      name: "&e%player%"
+      lore:
+        - "&7ELO: &b%elo%"
+        - "&7Wins: &a%wins% &8| &7Losses: &c%losses%"
+        - "&7Win rate: &e%winrate%%"
+        - "&7Win streak: &6%winstreak%"
+        - "&7K/D: &e%kd%"
+    unranked:
+      name: "&aUnranked"
+      lore:
+        - "&7Casual 1v1 without ELO."
+        - ""
+        - "&7Playing: &f%playing%"
+        - "&7Queued: &f%queued%"
+        - ""
+        - "&e▶ Click to choose a kit"
+    ranked:
+      name: "&bRanked"
+      lore:
+        - "&71v1 for ELO points."
+        - ""
+        - "&7Playing: &f%playing%"
+        - "&7Your ELO: &b%elo%"
+        - ""
+        - "&e▶ Click to choose a kit"
+    duel:
+      name: "&eChallenge a player"
+      lore:
+        - "&7Challenge a player directly."
+        - ""
+        - "&e▶ Click to choose a player"
+    party:
+      name: "&dParty"
+      lore:
+        - "&7Play together with friends."
+        - ""
+        - "%status%"
+        - ""
+        - "&e▶ Click to open"
+      in-party: "&7Party: &f%size% players"
+      no-party: "&7Not in a party"
+    spectate:
+      name: "&3Spectate"
+      lore:
+        - "&7Watch running fights."
+        - ""
+        - "&7Running: &f%matches%"
+        - ""
+        - "&e▶ Click to open"
+    kit-editor:
+      name: "&6Kit editor"
+      lore:
+        - "&7Arrange the items of your kits."
+        - ""
+        - "&e▶ Click to choose a kit"
+    leaderboard:
+      name: "&6Leaderboards"
+      lore:
+        - "&7The best players of the server."
+        - ""
+        - "&e▶ Click to open"
+    stats:
+      name: "&fYour statistics"
+      lore:
+        - "&7Your wins, ELO and fights."
+        - ""
+        - "&e▶ Click to open"
+    settings:
+      name: "&7Settings"
+      lore:
+        - "&7Requests, spectators, scoreboard."
+        - ""
+        - "&e▶ Click to open"
+
+  queue:
+    title: "&8%type% &7» &8Choose a kit"
+    info:
+      name: "&9%type%"
+      lore:
+        - "&7Players in queues: &f%queued%"
+    leave:
+      name: "&cLeave queue"
+      lore:
+        - "&7You are in the queue for %kit%&7."
+        - ""
+        - "&e▶ Click to leave"
+    kit-lore:
+      - "&7Playing: &f%playing%"
+      - "&7Queued: &f%queued%"
+      - "&7Free arenas: &f%arenas%"
+    kit-lore-ranked:
+      - "&7Your ELO: &b%elo%"
+    click-join: "&e▶ Click to join"
+    click-leave: "&c▶ Click to leave"
+
+  player-select:
+    title: "&8Choose a player"
+    search:
+      name: "&eSearch"
+      lore:
+        - "&8▸ &7Current: &f%search%"
+        - ""
+        - "&e&lLeft click &7to search"
+        - "&e&lRight click &7to reset"
+    search-prompt: "%prefix%&7Enter (part of) a name:"
+    player:
+      name: "&e%player%"
+      lore:
+        - "&7Status: %status%"
+        - "&7ELO: &b%elo%"
+        - "&7W/L: &a%wins%&7/&c%losses%"
+        - "&7Win rate: &e%winrate%%"
+        - ""
+        - "&e▶ Click to select"
+    status:
+      lobby: "&aIn lobby"
+      queue: "&eIn queue"
+      match: "&cIn a duel"
+      spectating: "&3Spectating"
+
+  duel-setup:
+    title: "&8Duel &7» &8%player%"
+    title-party: "&8Party duel &7» &8%player%"
+    target:
+      name: "&c%player%"
+      lore:
+        - "&7ELO: &b%elo%"
+        - "&7W/L: &a%wins%&7/&c%losses%"
+        - "&7Win rate: &e%winrate%%"
+    kit-random:
+      name: "&eKit: &7Random"
+      lore:
+        - "&7Without a choice a random kit is used."
+        - ""
+        - "&e▶ Click to choose a kit"
+    kit-selected:
+      - "&aSelected"
+      - "&e&lLeft click &7choose another kit"
+      - "&e&lRight click &7back to random"
+    arena-random:
+      name: "&eArena: &7Random"
+      lore:
+        - "&7Without a choice a random arena is used."
+        - ""
+        - "&e▶ Click to choose an arena"
+    arena-selected:
+      - "&aSelected"
+      - "&e▶ Click to change"
+    bet:
+      name: "&6Bet: &f%bet%"
+      lore:
+        - "&7The winner gets the bet."
+        - ""
+        - "&7Your balance: &6%balance%"
+        - ""
+        - "&e&lLeft click &a+%step%"
+        - "&e&lRight click &c-%step%"
+        - "&e&lShift click &7enter amount"
+    bet-prompt: "%prefix%&7Enter the bet amount:"
+    cancel:
+      name: "&cCancel"
+      lore:
+        - "&7Do not send the request."
+    send:
+      name: "&aSend request"
+      lore:
+        - "&7To: &e%player%"
+        - "&7Kit: %kit%"
+        - "&7Arena: %arena%"
+        - "&7Bet: &6%bet%"
+        - ""
+        - "&e▶ Click to send"
+
+  kit-select:
+    title: "&8Choose a kit"
+    title-editor: "&8Kit editor &7» &8Choose a kit"
+    lore:
+      - "&e▶ Click to select"
+    lore-editor:
+      - "&7Layout: %layout%"
+      - ""
+      - "&e▶ Click to edit"
+    layout-custom: "&acustom"
+    layout-default: "&7default"
+
+  arena-select:
+    title: "&8Choose an arena"
+    random:
+      name: "&eRandom arena"
+      lore:
+        - "&e▶ Click to select"
+    lore:
+      - "&7Status: %status%"
+      - ""
+      - "&e▶ Click to select"
+
+  party:
+    title: "&8Party"
+    create:
+      name: "&aCreate party"
+      lore:
+        - "&7Create a party and invite friends."
+        - ""
+        - "&e▶ Click to create"
+    browse:
+      name: "&eOpen parties"
+      lore:
+        - "&7Join open parties."
+        - ""
+        - "&7Open parties: &f%parties%"
+        - ""
+        - "&e▶ Click to browse"
+    info:
+      name: "&dYour party"
+      lore:
+        - "&7Leader: &e%leader%"
+        - "&7Members: &f%size%&7/&f%max%"
+        - "&7Status: %open%"
+    state-open: "&aopen"
+    state-closed: "&cinvite only"
+    member:
+      name: "&f%player%"
+      lore: []
+      lore-leader:
+        - "&e&lShift-left click &7make leader"
+        - "&e&lRight click &ckick"
+    member-leader:
+      name: "&6★ &e%player%"
+    invite:
+      name: "&aInvite player"
+      lore:
+        - "&7Invite a player."
+        - ""
+        - "&e▶ Click to choose a player"
+    invite-title: "&8Invite a player"
+    queue:
+      name: "&b%size%v%size% queue"
+      lore:
+        - "&7Queue for team fights."
+        - ""
+        - "&e▶ Click to choose a kit"
+    duel:
+      name: "&cParty duel"
+      lore:
+        - "&7Challenge another party."
+        - ""
+        - "&e▶ Click to choose a party leader"
+    duel-title: "&8Choose a party leader"
+    split:
+      name: "&eSplit fight"
+      lore:
+        - "&7Splits the party into two teams."
+        - ""
+        - "&e▶ Click to choose a kit"
+    split-title: "&8Split fight &7» &8Choose a kit"
+    toggle-open:
+      name: "&eParty: %state%"
+      lore:
+        - "&7Anyone can join open parties."
+        - ""
+        - "&e▶ Click to toggle"
+    disband:
+      name: "&cDisband party"
+      lore:
+        - "&7Disbands the party for everyone."
+        - ""
+        - "&e▶ Click to disband"
+    leave:
+      name: "&cLeave party"
+      lore:
+        - "&7Leaves the party."
+        - ""
+        - "&e▶ Click to leave"
+    section:
+      members:
+        name: "&dMembers &8» &f%size%/%max%"
+        lore: []
+      fight:
+        name: "&cFight"
+        lore: []
+      manage:
+        name: "&7Manage"
+        lore: []
+    leader-only:
+      - "&cOnly the party leader can do this."
+    external:
+      name: "&dParty via %plugin%"
+      lore:
+        - "&7Parties are managed by &f%plugin%&7."
+        - "&7Create a party there and it is"
+        - "&7used here automatically."
+    external-manage:
+      name: "&dManaged by %plugin%"
+      lore:
+        - "&7Invite, kick and leader changes"
+        - "&7are done with &f%plugin%&7."
+
+  party-list:
+    title: "&8Open parties"
+    entry:
+      name: "&e%leader%&7's party"
+      lore:
+        - "&7Members: &f%members%"
+        - ""
+        - "&e▶ Click to join"
+
+  spectate:
+    title: "&8Running duels"
+    title-admin: "&8Running matches &7(Admin)"
+    entry-name: "&9%team_a% &7vs &c%team_b%"
+    lore:
+      - "&7Type: &f%type%"
+      - "&7Kit: %kit%"
+      - "&7Arena: &f%arena%"
+      - "&7State: %state%"
+      - "&7Time: &f%duration%"
+      - "&7Spectators: &f%spectators%"
+      - ""
+      - "&e▶ Click to spectate"
+    lore-admin:
+      - "&cShift + right click: end match"
+
+  spectator-teleport:
+    title: "&8Teleport to a fighter"
+    lore:
+      - "&7Health: &c%health%❤"
+      - "&7Hits: &f%hits%"
+      - ""
+      - "&e▶ Click to teleport"
+
+  kit-editor:
+    title: "&8Kit editor &7» &8%kit%"
+    info: []
+    save:
+      name: "&aSave"
+      lore: []
+    reset:
+      name: "&eReset"
+      lore: []
+    cancel:
+      name: "&cCancel"
+      lore: []
+
+  stats:
+    title: "&8Statistics &7» &8%player%"
+    head:
+      name: "&e%player%"
+      lore:
+        - "&7%status%"
+    online: "&aOnline"
+    offline: "&7Offline"
+    elo:
+      name: "&bELO"
+      lore:
+        - "&f%value%"
+    wins:
+      name: "&aWins"
+      lore:
+        - "&f%value%"
+        - "&8▸ &7Win rate: &f%winrate%%"
+    losses:
+      name: "&cLosses"
+      lore:
+        - "&f%value%"
+        - "&8▸ &7Draws: &f%draws%"
+    kd:
+      name: "&eK/D"
+      lore:
+        - "&f%kd%"
+        - "&8▸ &7Kills: &f%kills%"
+        - "&8▸ &7Deaths: &f%deaths%"
+    winstreak:
+      name: "&6Win streak"
+      lore:
+        - "&f%value%"
+    best-winstreak:
+      name: "&6Best win streak"
+      lore:
+        - "&f%value%"
+    matches:
+      name: "&fMatches"
+      lore:
+        - "&f%value%"
+    kit-lore:
+      - "&7ELO: &b%elo%"
+      - "&7W/L: &a%wins%&7/&c%losses%"
+      - "&7Win rate: &e%winrate%%"
+    history:
+      name: "&eMatch history"
+      lore:
+        - "&7Your last fights."
+        - ""
+        - "&e▶ Click to open"
+    search:
+      name: "&eSearch player"
+      lore:
+        - "&7See the statistics of other players."
+        - ""
+        - "&8▸ &7Current: &f%player%"
+        - ""
+        - "&e&lLeft click &7enter a name"
+        - "&e&lRight click &7own statistics"
+    search-prompt: "%prefix%&7Type the name of the player:"
+    replays:
+      name: "&dReplays &8» &f%count%"
+      lore:
+        - "&7Watch fights again."
+        - ""
+        - "&e▶ Click to open"
+
+  history:
+    title: "&8Match history &7» &8%player%"
+    win:
+      name: "&aWin &7vs &f%opponent%"
+    loss:
+      name: "&cLoss &7vs &f%opponent%"
+    draw:
+      name: "&eDraw &7against &f%opponent%"
+    lore:
+      - "&7Kit: &f%kit%"
+      - "&7Arena: &f%arena%"
+      - "&7Type: &f%type%"
+      - "&7Duration: &f%duration%"
+      - "&7ELO: &f%elo%"
+      - "&8%date%"
+    replay:
+      - "&e▶ Click for the replay"
+
+  replays:
+    title: "&8Replays: &e%player%"
+    title-all: "&8All replays"
+    info:
+      name: "&dReplays"
+      lore:
+        - "&8▸ &7Kept for: &f%days% days"
+        - "&8▸ &7Per player: &flast %amount% fights"
+    empty:
+      name: "&cNo replays"
+      lore:
+        - "&7Every fight is recorded automatically."
+    entry:
+      name: "&e%team_a% &7vs &e%team_b%"
+      lore:
+        - "&8▸ &7Kit: &f%kit%"
+        - "&8▸ &7Arena: &f%arena%"
+        - "&8▸ &7Type: &f%type%"
+        - "&8▸ &7Length: &f%length%"
+        - "&8▸ &7Result: %result%"
+        - "&8%date%"
+        - ""
+        - "&e▶ Click to watch"
+      lore-delete:
+        - "&e&lShift-right click &cdelete"
+    result-winner: "&a%winner% &7won"
+    result-draw: "&eDraw"
+    delete-confirm: "&8&cDelete &8the replay?"
+
+  replay-players:
+    title: "&8Teleport to player"
+    lore:
+      - "&8▸ &7Health: &c❤%health% &8/ %max%"
+      - ""
+      - "&e▶ Click to teleport"
+    eliminated: []
+
+  leaderboard:
+    title: "&8Leaderboard &7» &8%category%"
+    kit-category: "ELO %kit%"
+    category:
+      name: "&e%category%"
+      lore:
+        - "&e▶ Click to show"
+      lore-selected:
+        - "&aSelected"
+    kits:
+      name: "&bELO per kit"
+      lore:
+        - "&7Leaderboard for one kit."
+        - ""
+        - "&e▶ Click to choose a kit"
+    kits-title: "&8Leaderboard &7» &8Choose a kit"
+    entry:
+      name: "%color%#%rank% &f%player%"
+      lore:
+        - "&7%category%: &e%value%"
+    empty-rank:
+      name: "&8#%rank% &7-"
+      lore: []
+    info:
+      name: "&7Updated every %minutes% min."
+      lore: []
+
+  settings:
+    title: "&8Settings"
+    requests:
+      name: "&eDuel requests: %state%"
+      lore:
+        - "&7Others can send you duel requests."
+        - ""
+        - "&e▶ Click to toggle"
+    party-invites:
+      name: "&eParty invites: %state%"
+      lore:
+        - "&7Others can invite you to parties."
+        - ""
+        - "&e▶ Click to toggle"
+    spectators:
+      name: "&eSpectators: %state%"
+      lore:
+        - "&7Others may watch your fights."
+        - ""
+        - "&e▶ Click to toggle"
+    scoreboard:
+      name: "&eScoreboard: %state%"
+      lore:
+        - "&7Shows the Duels scoreboard."
+        - ""
+        - "&e▶ Click to toggle"
+
+  match-inventory:
+    title: "&8Inventory &7» &8%player%"
+    health:
+      name: "&cHealth: %health%❤"
+      lore:
+        - "%bar%"
+        - "&7of %max%❤"
+    food:
+      name: "&6Food: %food%/20"
+      lore: []
+    effects:
+      name: "&dPotion effects"
+    effect-line: "&7- &f%effect%"
+    no-effects: "&7No effects"
+    potions:
+      name: "&dPotions left: %amount%"
+      lore: []
+    stats:
+      name: "&eMatch statistics"
+      lore:
+        - "&7Hits: &f%hits%"
+        - "&7Longest combo: &f%combo%"
+        - "&7Damage dealt: &c%damage%❤"
+    dead:
+      name: "&cDied"
+      lore: []
+    alive:
+      name: "&aSurvived"
+      lore: []
+
+  confirm:
+    title: "&8Are you sure?"
+    info:
+      lore:
+        - "&7This cannot be undone."
+    accept:
+      name: "&aConfirm"
+      lore:
+        - "&e▶ Click to confirm"
+    decline:
+      name: "&cCancel"
+      lore:
+        - "&e▶ Click to cancel"
+
+  admin:
+    title: "&8Duels Admin"
+    info:
+      name: "&cDuels &7v%version%"
+      lore:
+        - "&8┌ &7Storage"
+        - "&8└ &f%storage%"
+        - "&8┌ &7Platform"
+        - "&8└ &f%platform%"
+        - ""
+        - "&8▸ &7Arenas: &f%arenas%"
+        - "&8▸ &7Ready: &a%ready%"
+        - "&8▸ &7Kits: &f%kits%"
+        - "&8▸ &7Running matches: &f%matches%"
+    arenas:
+      name: "&aArenas"
+      lore:
+        - "&7Create and set up arenas."
+        - ""
+        - "&e▶ Click to open"
+    kits:
+      name: "&bKits"
+      lore:
+        - "&7Create and edit kits."
+        - ""
+        - "&e▶ Click to open"
+    matches:
+      name: "&eRunning matches"
+      lore:
+        - "&7Spectate or end matches."
+        - ""
+        - "&8▸ &7Running: &f%matches%"
+        - ""
+        - "&e▶ Click to open"
+    lobby:
+      name: "&dLobby"
+      lore:
+        - "&7Players go here after a duel."
+        - ""
+        - "&8┌ &7Current"
+        - "&8└ &f%lobby%"
+        - ""
+        - "&e&lLeft click &7set to your position"
+        - "&e&lRight click &7teleport there"
+        - "&e&lShift-right click &creset"
+    lobby-unset:
+      name: "&dLobby"
+      lore:
+        - "&7Without a lobby players go back to where they started."
+        - ""
+        - "&e▶ Click to set it to your position"
+    lobby-reset-confirm: "&8&cReset &8the lobby?"
+    wand:
+      name: "&6Arena wand"
+      lore:
+        - "&7Selects the area of an arena."
+        - ""
+        - "&e▶ Click to get the wand"
+    reload:
+      name: "&7Reload"
+      lore:
+        - "&7Reloads config and messages."
+        - ""
+        - "&e▶ Click to reload"
+
+  arena-list:
+    title: "&8Arenas"
+    create:
+      name: "&aCreate arena"
+      lore:
+        - "&7Creates a new arena."
+        - ""
+        - "&e▶ Click and enter a name"
+    lore:
+      - "&7Status: %status%"
+      - "&7Kits: &f%kits%"
+    missing: "&c✘ &7%step%"
+    click:
+      - "&e▶ Click to edit"
+
+  arena-editor:
+    title: "&8Arena: &e%arena%"
+    info:
+      lore:
+        - "&8▸ &7Status: %status%"
+      complete: "&a✔ Ready to use"
+      incomplete: "&c✘ Setup not finished yet"
+    step-done: "&a ✔ &7%step%"
+    step-missing: "&c ✘ &7%step%"
+    step-optional: "&8 ○ %step% (optional)"
+    region-step: "Arena area"
+    section:
+      spawns:
+        name: "&bSpawn points"
+        lore:
+          - "&7Where players appear."
+      region:
+        name: "&aArena area"
+        lore:
+          - "&7Is reset after every fight."
+      general:
+        name: "&6General"
+        lore:
+          - "&7Icon, name, kits."
+    not-set: "&8▸ &7Current: &cnot set"
+    not-set-optional: "&8▸ &7Current: &8not set (optional)"
+    set-at: "&8▸ &7Current: &f%location%"
+    location-actions:
+      - "&e&lLeft click &7set to your position"
+      - "&e&lRight click &7teleport there"
+    location-actions-optional:
+      - "&e&lLeft click &7set to your position"
+      - "&e&lRight click &7teleport there"
+      - "&e&lShift-right click &cremove"
+    location-actions-unset:
+      - "&e▶ Click to set it to your position"
+    spawn-a:
+      name: "Spawn 1"
+    spawn-b:
+      name: "Spawn 2"
+    spectator:
+      name: "Spectator spawn"
+    lobby:
+      name: "Arena lobby"
+    pos1:
+      name: "Corner 1"
+    pos2:
+      name: "Corner 2"
+    wand:
+      name: "&6Get wand"
+      lore:
+        - "&7Left/right click blocks to pick the corners."
+        - ""
+        - "&e▶ Click to get the wand"
+    from-wand:
+      name: "&6Use selection"
+      lore:
+        - "&7Sets the corners from your wand selection."
+        - ""
+        - "&8▸ &7Selection complete: %selection%"
+        - ""
+        - "&e▶ Click to apply"
+    icon:
+      name: "&eIcon"
+      lore:
+        - "&7Shown in the arena selection."
+        - ""
+        - "&8▸ &7Current: &f%icon%"
+        - ""
+        - "&e▶ Click to choose an icon"
+    rename:
+      name: "&eName"
+      lore:
+        - "&8▸ &7Current: &f%name%"
+        - ""
+        - "&e▶ Click to rename"
+    kits:
+      name: "&bAllowed kits"
+      lore:
+        - "&7No selection = all kits allowed."
+        - ""
+        - "&8┌ &7Current"
+        - "&8└ &f%kits%"
+        - ""
+        - "&e▶ Click to change"
+    enabled:
+      name: "&eArena enabled"
+      lore:
+        - "&7Disabled arenas are not used."
+        - ""
+        - "&8▸ &7Status: %state%"
+        - ""
+        - "&e▶ Click to toggle"
+    teleport:
+      name: "&5Teleport to the arena"
+      lore:
+        - "&7To the spectator spawn of the arena."
+        - ""
+        - "&e▶ Click to teleport"
+    delete:
+      name: "&cDelete arena"
+      lore:
+        - "&7The blocks in the world stay."
+        - ""
+        - "&c▶ Click to delete"
+    delete-confirm: "&8Delete arena &c%arena%&8?"
+    show-region:
+      name: "&eShow area"
+      lore:
+        - "&7Shows the edges with particles."
+        - ""
+        - "&e▶ Click to show"
+
+  arena-kits:
+    title: "&8Kits of %arena%"
+    info:
+      name: "&eAllowed kits"
+      lore: []
+    allowed:
+      - "&aAllowed"
+      - ""
+      - "&e▶ Click to toggle"
+    not-allowed:
+      - "&e▶ Click to toggle"
+
+  kit-list:
+    title: "&8Kits"
+    create:
+      name: "&aCreate kit"
+      lore:
+        - "&7Your inventory becomes the kit."
+        - ""
+        - "&e▶ Click and enter a name"
+    lore:
+      - "&7Mode: &f%mode%"
+      - "&7Enabled: %enabled%"
+      - "&7Ranked: %ranked% &8| &7Unranked: %unranked%"
+    click:
+      - "&e▶ Click to edit"
+
+  kit-admin:
+    title: "&8Kit: &e%kit%"
+    preview-mode: "&8▸ &7Mode: &f%mode%"
+    section:
+      contents:
+        name: "&6Contents"
+        lore:
+          - "&7Items and effects."
+      appearance:
+        name: "&bAppearance"
+        lore:
+          - "&7Look in the menus."
+      game:
+        name: "&cGame"
+        lore:
+          - "&7Mode, rules and arenas."
+      queues:
+        name: "&aQueues & access"
+        lore:
+          - "&7Where and by whom it is played."
+    set-contents:
+      name: "&aTake contents"
+      lore:
+        - "&7Your inventory becomes the kit contents."
+        - ""
+        - "&e▶ Click to take"
+    load:
+      name: "&eTry the kit"
+      lore:
+        - "&7Puts the kit into your inventory."
+        - ""
+        - "&e▶ Click to load"
+    effects:
+      name: "&dEffects &8» &f%count%"
+      lore-top:
+        - "&7Given at the start of every fight."
+      line: "&8▸ &f%effect% %level% &8(%duration%)"
+      lore:
+        - "&e▶ Click to edit"
+    no-effects: "&8▸ &7No effects"
+    icon:
+      name: "&eIcon"
+      lore:
+        - "&7Shown in all menus."
+        - ""
+        - "&8▸ &7Current: &f%icon%"
+        - ""
+        - "&e▶ Click to choose an icon"
+    rename:
+      name: "&eName"
+      lore:
+        - "&7Statistics are kept."
+        - ""
+        - "&8▸ &7Current: &f%name%"
+        - ""
+        - "&e▶ Click to rename"
+    description:
+      name: "&eDescription"
+      lore:
+        - "&7Shown below the kit name."
+        - ""
+        - "&8▸ &7Lines: &f%lines%"
+        - ""
+        - "&e▶ Click to edit"
+    mode:
+      name: "&cMode: &f%mode%"
+      lore:
+        - "&8┌ &7How it is played"
+        - "&8└ &f%description%"
+        - ""
+        - "&e▶ Click to change"
+    rules:
+      name: "&cRules"
+      lore:
+        - "&7Building, hunger, fall damage ..."
+        - ""
+        - "&e▶ Click to open"
+    arenas:
+      name: "&2Allowed arenas"
+      lore:
+        - "&7No selection = all arenas."
+        - ""
+        - "&8┌ &7Current"
+        - "&8└ &f%arenas%"
+        - ""
+        - "&e▶ Click to change"
+    ranked:
+      name: "&bRanked queue"
+      lore:
+        - "&7Playable in the ranked queue."
+        - ""
+        - "&8▸ &7Status: %state%"
+        - ""
+        - "&e▶ Click to toggle"
+    unranked:
+      name: "&aUnranked queue"
+      lore:
+        - "&7Playable in the unranked queue."
+        - ""
+        - "&8▸ &7Status: %state%"
+        - ""
+        - "&e▶ Click to toggle"
+    editable:
+      name: "&6Kit editor"
+      lore:
+        - "&7Players may arrange the items."
+        - ""
+        - "&8▸ &7Status: %state%"
+        - ""
+        - "&e▶ Click to toggle"
+    permission:
+      name: "&ePermission"
+      lore:
+        - "&7Only players with the permission see the kit."
+        - ""
+        - "&8┌ &7Players need"
+        - "&8└ &f%permission%"
+        - ""
+        - "&e&lLeft click &7enter your own"
+        - "&e&lShift-click &7use %suggested%"
+        - "&e&lRight click &cremove"
+    permission-none:
+      name: "&ePermission"
+      lore:
+        - "&7Everyone may play the kit."
+        - ""
+        - "&8┌ &7Suggestion"
+        - "&8└ &f%suggested%"
+        - ""
+        - "&e&lLeft click &7enter your own"
+        - "&e&lShift-click &7use the suggestion"
+    enabled:
+      name: "&eKit enabled"
+      lore:
+        - "&7Disabled kits cannot be selected."
+        - ""
+        - "&8▸ &7Status: %state%"
+        - ""
+        - "&e▶ Click to toggle"
+    delete:
+      name: "&cDelete kit"
+      lore:
+        - "&7Deletes the kit forever."
+        - ""
+        - "&c▶ Click to delete"
+    delete-confirm: "&8Delete kit &c%kit%&8?"
+
+  kit-rules:
+    title: "&8Rules: &e%kit%"
+    mode:
+      name: "&cMode: &f%mode%"
+      lore:
+        - "&8┌ &7How it is played"
+        - "&8└ &f%description%"
+        - ""
+        - "&e▶ Click to change the mode"
+    category:
+      combat:
+        name: "&cCombat"
+        lore:
+          - "&7Damage, health, cooldowns."
+      world:
+        name: "&aWorld"
+        lore:
+          - "&7Building, falling, water, blocks."
+      player:
+        name: "&6Player"
+        lore:
+          - "&7Hunger, regeneration, items."
+      flow:
+        name: "&bMatch flow"
+        lore:
+          - "&7Course of the fight."
+    toggle-lore:
+      - "%description%"
+      - ""
+      - "&8▸ &7Status: %state%"
+      - ""
+      - "&e▶ Click to toggle"
+    numeric-lore:
+      - "%description%"
+      - ""
+      - "&8▸ &7Value: &f%value%"
+      - "&8▸ &7Allowed: &f%min% &7to &f%max%"
+      - ""
+      - "&e&lLeft click &7+1   &e&lRight click &7-1"
+      - "&e&lShift-click &7±10"
+    reset:
+      name: "&eReset rules"
+      lore:
+        - "&7defaults of &f%mode%&7."
+        - ""
+        - "&e▶ Click to reset"
+    reset-confirm: "&8Reset rules to &e%mode%&8?"
+    interact:
+      name: "&eBlock interaction &8» &f%count%"
+      lore:
+        - "&7Use doors, chests and co."
+        - ""
+        - "&8┌ &7Allowed"
+        - "&8└ &f%allowed%"
+        - ""
+        - "&e▶ Click to set up"
+      none: "nothing"
+
+  kit-interact:
+    title: "&8Block interaction: &e%kit%"
+    info:
+      name: "&eBlock interaction"
+      lore:
+        - "&7Default: no blocks."
+        - ""
+        - "&8▸ &7Allowed: &f%count%&7/&f%total%"
+    entry-lore:
+      - "&8▸ &7Status: %state%"
+      - "&8▸ &7Blocks: &f%blocks%"
+      - ""
+      - "&e▶ Click to toggle"
+    allowed: "&aAllowed"
+    blocked: "&cBlocked"
+    allow-all:
+      name: "&aAllow everything"
+      lore:
+        - "&e▶ Click to allow"
+    block-all:
+      name: "&cBlock everything"
+      lore:
+        - "&e▶ Click to block"
+
+  kit-mode:
+    title: "&8Mode: &e%kit%"
+    entry-lore:
+      - "&8┌ &7How it is played"
+      - "&8└ &f%description%"
+      - ""
+      - "&e▶ Click to select"
+    selected-lore:
+      - "&8┌ &7How it is played"
+      - "&8└ &f%description%"
+      - ""
+      - "&a✔ Selected"
+    confirm: "&8Choose mode &e%mode%&8?"
+
+  kit-effects:
+    title: "&8Effects: &e%kit%"
+    whole-match: "whole match"
+    active:
+      name: "&a%effect% %level%"
+      lore:
+        - "&8▸ &7Level: &f%level% &7of &f%max_level%"
+        - "&8▸ &7Duration: &f%duration%"
+        - ""
+        - "&e&lLeft click &cremove"
+        - "&e&lRight click &7raise level"
+        - "&e&lShift-click &7change duration"
+    inactive:
+      name: "&7%effect%"
+      lore:
+        - "&e▶ Click to add"
+    search:
+      name: "&eSearch"
+      lore:
+        - "&8▸ &7Search: &f%search%"
+        - ""
+        - "&e&lLeft click &7enter a search term"
+        - "&e&lRight click &7clear search"
+    info:
+      name: "&dEffects"
+      lore:
+        - "&7Given at the start of every fight."
+        - ""
+        - "&8▸ &7Active: &f%count%"
+    only-active:
+      name: "&eShow only active"
+      lore:
+        - "&8▸ &7Status: %state%"
+        - ""
+        - "&e▶ Click to toggle"
+    clear:
+      name: "&cRemove all"
+      lore:
+        - "&c▶ Click to remove"
+
+  kit-description:
+    title: "&8Description: &e%kit%"
+    empty: "&8No description"
+    line:
+      name: "&eLine %number%"
+      lore:
+        - "&8┌ &7Text"
+        - "&8└ %text%"
+        - ""
+        - "&e&lLeft click &7edit"
+        - "&e&lRight click &cdelete"
+        - "&e&lShift-left click &7move up"
+        - "&e&lShift-right click &7move down"
+    add:
+      name: "&aAdd line"
+      lore:
+        - "&7Type the text in the chat afterwards."
+        - ""
+        - "&e▶ Click to add"
+    clear:
+      name: "&cDelete all"
+      lore:
+        - "&c▶ Click to delete"
+    clear-confirm: "&8&cDelete &8the whole description?"
+
+  icon-picker:
+    title: "&8Icon: &e%name%"
+    entry-lore:
+      - "&e▶ Click to select"
+    selected-lore:
+      - "&a✔ Current icon"
+    search:
+      name: "&eSearch"
+      lore:
+        - "&7Searches the name, e.g. sand."
+        - ""
+        - "&8▸ &7Search: &f%search%"
+        - ""
+        - "&e&lLeft click &7enter a search term"
+        - "&e&lRight click &7clear search"
+    from-inventory:
+      name: "&6Use your own item"
+      lore:
+        - "&7Click an item in your inventory."
+    filter:
+      name: "&eFilter: &f%filter%"
+      lore:
+        - "&8▸ &7Showing: &f%filter%"
+        - ""
+        - "&e▶ Click to switch"
+      all: "Everything"
+      blocks: "Blocks"
+      items: "Items"
+
+
+
+
+
+  kit-arenas:
+    title: "&8Arenas of %kit%"
+    info:
+      name: "&eAllowed arenas"
+      lore: []
